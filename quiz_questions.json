@@ -1,0 +1,730 @@
+{
+  "questions": [
+    {
+      "question": "Which pony becomes the Princess of Friendship?",
+      "options": {
+        "A": "Rarity",
+        "B": "Twilight Sparkle",
+        "C": "Applejack",
+        "D": "Fluttershy"
+      },
+      "correct_answer": "B",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What kind of creature is Spike?",
+      "options": {
+        "A": "A dragon",
+        "B": "A griffon",
+        "C": "A phoenix",
+        "D": "A unicorn"
+      },
+      "correct_answer": "A",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What is the name of the Apple family farm?",
+      "options": {
+        "A": "Cloudsdale Farm",
+        "B": "Carousel Acres",
+        "C": "Sweet Apple Acres",
+        "D": "Sugarcube Orchard"
+      },
+      "correct_answer": "C",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which pony represents the Element of Laughter?",
+      "options": {
+        "A": "Fluttershy",
+        "B": "Applejack",
+        "C": "Rarity",
+        "D": "Pinkie Pie"
+      },
+      "correct_answer": "D",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which pony is famous for her speed and rainbow-colored mane?",
+      "options": {
+        "A": "Rainbow Dash",
+        "B": "Twilight Sparkle",
+        "C": "Applejack",
+        "D": "Rarity"
+      },
+      "correct_answer": "A",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which pony is especially known for caring for animals?",
+      "options": {
+        "A": "Pinkie Pie",
+        "B": "Fluttershy",
+        "C": "Rainbow Dash",
+        "D": "Applejack"
+      },
+      "correct_answer": "B",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which pony is a talented fashion designer?",
+      "options": {
+        "A": "Applejack",
+        "B": "Pinkie Pie",
+        "C": "Rarity",
+        "D": "Fluttershy"
+      },
+      "correct_answer": "C",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What is the name of the town where Twilight and her friends live?",
+      "options": {
+        "A": "Manehattan",
+        "B": "Cloudsdale",
+        "C": "Canterlot",
+        "D": "Ponyville"
+      },
+      "correct_answer": "D",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which princess raises the sun?",
+      "options": {
+        "A": "Princess Celestia",
+        "B": "Princess Luna",
+        "C": "Princess Cadance",
+        "D": "Princess Twilight"
+      },
+      "correct_answer": "A",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which princess is associated with the moon and nighttime?",
+      "options": {
+        "A": "Princess Celestia",
+        "B": "Princess Luna",
+        "C": "Princess Cadance",
+        "D": "Princess Flurry Heart"
+      },
+      "correct_answer": "B",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What type of pony is Rainbow Dash?",
+      "options": {
+        "A": "Earth pony",
+        "B": "Unicorn",
+        "C": "Pegasus",
+        "D": "Alicorn"
+      },
+      "correct_answer": "C",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What type of pony is Rarity?",
+      "options": {
+        "A": "Pegasus",
+        "B": "Earth pony",
+        "C": "Alicorn",
+        "D": "Unicorn"
+      },
+      "correct_answer": "D",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What type of pony is Applejack?",
+      "options": {
+        "A": "Earth pony",
+        "B": "Pegasus",
+        "C": "Unicorn",
+        "D": "Alicorn"
+      },
+      "correct_answer": "A",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Where does Pinkie Pie work?",
+      "options": {
+        "A": "Carousel Boutique",
+        "B": "Sugarcube Corner",
+        "C": "Sweet Apple Acres",
+        "D": "The Golden Oak Library"
+      },
+      "correct_answer": "B",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What is the name of Fluttershy's pet rabbit?",
+      "options": {
+        "A": "Gummy",
+        "B": "Tank",
+        "C": "Angel",
+        "D": "Winona"
+      },
+      "correct_answer": "C",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What kind of animal is Rainbow Dash's pet Tank?",
+      "options": {
+        "A": "An owl",
+        "B": "A dog",
+        "C": "A rabbit",
+        "D": "A tortoise"
+      },
+      "correct_answer": "D",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What kind of animal is Pinkie Pie's pet Gummy?",
+      "options": {
+        "A": "An alligator",
+        "B": "A cat",
+        "C": "A tortoise",
+        "D": "An owl"
+      },
+      "correct_answer": "A",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What is the name of Applejack's dog?",
+      "options": {
+        "A": "Angel",
+        "B": "Winona",
+        "C": "Gummy",
+        "D": "Tank"
+      },
+      "correct_answer": "B",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What kind of animal is Twilight Sparkle's pet Owlowiscious?",
+      "options": {
+        "A": "A rabbit",
+        "B": "A dog",
+        "C": "An owl",
+        "D": "An alligator"
+      },
+      "correct_answer": "C",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which pony represents the Element of Honesty?",
+      "options": {
+        "A": "Rarity",
+        "B": "Pinkie Pie",
+        "C": "Fluttershy",
+        "D": "Applejack"
+      },
+      "correct_answer": "D",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What is the name of Rarity's clothing shop in Ponyville?",
+      "options": {
+        "A": "Carousel Boutique",
+        "B": "Sugarcube Corner",
+        "C": "Golden Oak Library",
+        "D": "Sweet Apple Acres"
+      },
+      "correct_answer": "A",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Who are the three original members of the Cutie Mark Crusaders?",
+      "options": {
+        "A": "Twilight, Spike, and Starlight",
+        "B": "Apple Bloom, Sweetie Belle, and Scootaloo",
+        "C": "Pinkie, Fluttershy, and Rarity",
+        "D": "Luna, Celestia, and Cadance"
+      },
+      "correct_answer": "B",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What do the Cutie Mark Crusaders help other young ponies discover?",
+      "options": {
+        "A": "A new home",
+        "B": "A hidden treasure",
+        "C": "Their special talents and cutie marks",
+        "D": "How to become princesses"
+      },
+      "correct_answer": "C",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What is the name of Twilight Sparkle's older brother?",
+      "options": {
+        "A": "Big Macintosh",
+        "B": "Zephyr Breeze",
+        "C": "Cheese Sandwich",
+        "D": "Shining Armor"
+      },
+      "correct_answer": "D",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Who is Shining Armor married to?",
+      "options": {
+        "A": "Princess Cadance",
+        "B": "Princess Luna",
+        "C": "Rarity",
+        "D": "Princess Celestia"
+      },
+      "correct_answer": "A",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Who are Flurry Heart's parents?",
+      "options": {
+        "A": "Celestia and Luna",
+        "B": "Cadance and Shining Armor",
+        "C": "Twilight and Spike",
+        "D": "Applejack and Big Macintosh"
+      },
+      "correct_answer": "B",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What is Princess Luna's relationship to Princess Celestia?",
+      "options": {
+        "A": "Her student",
+        "B": "Her daughter",
+        "C": "Her younger sister",
+        "D": "Her aunt"
+      },
+      "correct_answer": "C",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What is the name of Princess Luna's villainous form?",
+      "options": {
+        "A": "Daybreaker",
+        "B": "Queen Chrysalis",
+        "C": "Nightmare Rarity",
+        "D": "Nightmare Moon"
+      },
+      "correct_answer": "D",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What kind of creature is Discord?",
+      "options": {
+        "A": "A draconequus",
+        "B": "A changeling",
+        "C": "A dragon",
+        "D": "A griffon"
+      },
+      "correct_answer": "A",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which pony helps Discord learn about friendship?",
+      "options": {
+        "A": "Applejack",
+        "B": "Fluttershy",
+        "C": "Rainbow Dash",
+        "D": "Rarity"
+      },
+      "correct_answer": "B",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Who is the queen of the changelings in the series?",
+      "options": {
+        "A": "Princess Cadance",
+        "B": "Starlight Glimmer",
+        "C": "Queen Chrysalis",
+        "D": "Princess Luna"
+      },
+      "correct_answer": "C",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which My Little Pony villain steals the magic of other creatures?",
+      "options": {
+        "A": "Discord",
+        "B": "King Sombra",
+        "C": "Trixie",
+        "D": "Tirek"
+      },
+      "correct_answer": "D",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which young villain conspires with Tirek and Queen Chrysalis?",
+      "options": {
+        "A": "Cozy Glow",
+        "B": "Apple Bloom",
+        "C": "Scootaloo",
+        "D": "Sweetie Belle"
+      },
+      "correct_answer": "A",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What unusual idea did Starlight Glimmer promote in her village?",
+      "options": {
+        "A": "Everypony should become a Wonderbolt",
+        "B": "Everypony should have an equal sign cutie mark",
+        "C": "Everypony should move to Canterlot",
+        "D": "Everypony should become a unicorn"
+      },
+      "correct_answer": "B",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What is Trixie best known for doing?",
+      "options": {
+        "A": "Running a farm",
+        "B": "Training the Wonderbolts",
+        "C": "Performing as a stage magician",
+        "D": "Raising the sun"
+      },
+      "correct_answer": "C",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What kind of animal is Zecora?",
+      "options": {
+        "A": "A griffon",
+        "B": "A dragon",
+        "C": "A yak",
+        "D": "A zebra"
+      },
+      "correct_answer": "D",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Where does Zecora live?",
+      "options": {
+        "A": "In the Everfree Forest",
+        "B": "In Cloudsdale",
+        "C": "At Sugarcube Corner",
+        "D": "In the Crystal Empire"
+      },
+      "correct_answer": "A",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What are the Wonderbolts?",
+      "options": {
+        "A": "A group of royal unicorns",
+        "B": "An elite flying team",
+        "C": "A family of bakers",
+        "D": "A team of earth-pony farmers"
+      },
+      "correct_answer": "B",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which Wonderbolt is a well-known team captain and instructor?",
+      "options": {
+        "A": "Derpy",
+        "B": "Spitfire",
+        "C": "Gilda",
+        "D": "Maud Pie"
+      },
+      "correct_answer": "B",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which country is the setting of My Little Pony: Friendship Is Magic?",
+      "options": {
+        "A": "Griffonstone",
+        "B": "Yakyakistan",
+        "C": "Equestria",
+        "D": "Maregypt"
+      },
+      "correct_answer": "C",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What does a pony's cutie mark usually represent?",
+      "options": {
+        "A": "Their favorite food",
+        "B": "Their special talent or calling",
+        "C": "Their family name",
+        "D": "Their age"
+      },
+      "correct_answer": "B",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which city is the royal capital of Equestria?",
+      "options": {
+        "A": "Ponyville",
+        "B": "Cloudsdale",
+        "C": "Canterlot",
+        "D": "Manehattan"
+      },
+      "correct_answer": "C",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What shape appears in the center of Twilight Sparkle's cutie mark?",
+      "options": {
+        "A": "A six-pointed star",
+        "B": "A horseshoe",
+        "C": "A heart",
+        "D": "A crescent moon"
+      },
+      "correct_answer": "A",
+      "difficulty": "hard"
+    },
+    {
+      "question": "What symbols appear on Applejack's cutie mark?",
+      "options": {
+        "A": "Balloons",
+        "B": "Three apples",
+        "C": "Butterflies",
+        "D": "Diamonds"
+      },
+      "correct_answer": "B",
+      "difficulty": "hard"
+    },
+    {
+      "question": "What is shown on Pinkie Pie's cutie mark?",
+      "options": {
+        "A": "Three apples",
+        "B": "A rainbow bolt",
+        "C": "Balloons",
+        "D": "Butterflies"
+      },
+      "correct_answer": "C",
+      "difficulty": "hard"
+    },
+    {
+      "question": "What appears on Fluttershy's cutie mark?",
+      "options": {
+        "A": "A six-pointed star",
+        "B": "Diamonds",
+        "C": "Balloons",
+        "D": "Butterflies"
+      },
+      "correct_answer": "D",
+      "difficulty": "hard"
+    },
+    {
+      "question": "What shapes appear on Rarity's cutie mark?",
+      "options": {
+        "A": "Three blue diamonds",
+        "B": "Three apples",
+        "C": "Pink balloons",
+        "D": "A rainbow bolt"
+      },
+      "correct_answer": "A",
+      "difficulty": "hard"
+    },
+    {
+      "question": "What is the main symbol in Rainbow Dash's cutie mark?",
+      "options": {
+        "A": "A crescent moon",
+        "B": "A lightning bolt with a rainbow",
+        "C": "A butterfly",
+        "D": "A diamond"
+      },
+      "correct_answer": "B",
+      "difficulty": "hard"
+    },
+    {
+      "question": "What does Twilight Sparkle's cutie mark feature around its central star?",
+      "options": {
+        "A": "Small clouds",
+        "B": "Tiny apples",
+        "C": "Smaller white stars",
+        "D": "Blue diamonds"
+      },
+      "correct_answer": "C",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Who is Nightmare Moon?",
+      "options": {
+        "A": "Princess Luna transformed by jealousy and darkness",
+        "B": "Princess Celestia's student",
+        "C": "Queen Chrysalis in disguise",
+        "D": "A dragon from the Crystal Empire"
+      },
+      "correct_answer": "A",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Which villain once ruled the Crystal Empire through fear?",
+      "options": {
+        "A": "Tirek",
+        "B": "King Sombra",
+        "C": "Discord",
+        "D": "Cozy Glow"
+      },
+      "correct_answer": "B",
+      "difficulty": "hard"
+    },
+    {
+      "question": "What protects the Crystal Empire and helps restore its hope?",
+      "options": {
+        "A": "The Elements of Laughter",
+        "B": "The Golden Oak Library",
+        "C": "The Crystal Heart",
+        "D": "The Cutie Map"
+      },
+      "correct_answer": "C",
+      "difficulty": "hard"
+    },
+    {
+      "question": "What role does Starlight Glimmer eventually take in Twilight's life?",
+      "options": {
+        "A": "She becomes Applejack's farm manager",
+        "B": "She becomes Queen of the Changelings",
+        "C": "She becomes the captain of the Wonderbolts",
+        "D": "She studies friendship as Twilight's student"
+      },
+      "correct_answer": "D",
+      "difficulty": "hard"
+    },
+    {
+      "question": "What is one task Spike often performs for Twilight?",
+      "options": {
+        "A": "Delivering her letters",
+        "B": "Raising the moon",
+        "C": "Designing Rarity's dresses",
+        "D": "Training the Wonderbolts"
+      },
+      "correct_answer": "A",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Who is Fluttershy's younger brother?",
+      "options": {
+        "A": "Shining Armor",
+        "B": "Zephyr Breeze",
+        "C": "Big Macintosh",
+        "D": "Cheese Sandwich"
+      },
+      "correct_answer": "B",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Which city is Rainbow Dash originally from?",
+      "options": {
+        "A": "Ponyville",
+        "B": "Manehattan",
+        "C": "Cloudsdale",
+        "D": "Canterlot"
+      },
+      "correct_answer": "C",
+      "difficulty": "hard"
+    },
+    {
+      "question": "What is the name of Applejack's older brother?",
+      "options": {
+        "A": "Shining Armor",
+        "B": "Zephyr Breeze",
+        "C": "Thorax",
+        "D": "Big Macintosh"
+      },
+      "correct_answer": "D",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Which Cutie Mark Crusader is Applejack's younger sister?",
+      "options": {
+        "A": "Apple Bloom",
+        "B": "Sweetie Belle",
+        "C": "Scootaloo",
+        "D": "Flurry Heart"
+      },
+      "correct_answer": "A",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Which Cutie Mark Crusader is Rarity's younger sister?",
+      "options": {
+        "A": "Apple Bloom",
+        "B": "Sweetie Belle",
+        "C": "Scootaloo",
+        "D": "Marble Pie"
+      },
+      "correct_answer": "B",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Which pony is a huge fan of Rainbow Dash and hopes to fly?",
+      "options": {
+        "A": "Sweetie Belle",
+        "B": "Apple Bloom",
+        "C": "Scootaloo",
+        "D": "Maud Pie"
+      },
+      "correct_answer": "C",
+      "difficulty": "hard"
+    },
+    {
+      "question": "What is Cheese Sandwich known for doing?",
+      "options": {
+        "A": "Guarding the Crystal Empire",
+        "B": "Teaching magic in Canterlot",
+        "C": "Leading the Wonderbolts",
+        "D": "Planning parties"
+      },
+      "correct_answer": "D",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Which of Pinkie Pie's sisters is known for being serious and rock-loving?",
+      "options": {
+        "A": "Maud Pie",
+        "B": "Rarity",
+        "C": "Applejack",
+        "D": "Cadance"
+      },
+      "correct_answer": "A",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Who is the elderly Apple family member often seen sharing stories?",
+      "options": {
+        "A": "Aunt Holiday",
+        "B": "Granny Smith",
+        "C": "Princess Luna",
+        "D": "Daring Do"
+      },
+      "correct_answer": "B",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Which changeling becomes a friend and leader after choosing kindness?",
+      "options": {
+        "A": "Queen Chrysalis",
+        "B": "King Sombra",
+        "C": "Thorax",
+        "D": "Tirek"
+      },
+      "correct_answer": "C",
+      "difficulty": "hard"
+    },
+    {
+      "question": "In My Little Pony: Equestria Girls, who was once Celestia's student?",
+      "options": {
+        "A": "Trixie",
+        "B": "Starlight Glimmer",
+        "C": "Moondancer",
+        "D": "Sunset Shimmer"
+      },
+      "correct_answer": "D",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Where is the ancient Tree of Harmony found?",
+      "options": {
+        "A": "In the Everfree Forest",
+        "B": "Under Sugarcube Corner",
+        "C": "In Cloudsdale",
+        "D": "Inside Carousel Boutique"
+      },
+      "correct_answer": "A",
+      "difficulty": "hard"
+    }
+  ]
+}
